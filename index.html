@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdullah Yasin — Full Stack AI Engineer</title>
+    <meta
+      name="description"
+      content="Personal portfolio of Abdullah Yasin, Full Stack AI Engineer and BS Information Technology graduate based in Lahore, Pakistan."
+    />
+    <meta property="og:title" content="Abdullah Yasin — Full Stack AI Engineer" />
+    <meta
+      property="og:description"
+      content="Personal portfolio of Abdullah Yasin, Full Stack AI Engineer and BS Information Technology graduate based in Lahore, Pakistan."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (() => {
+        try {
+          const saved = localStorage.getItem('portfolio-theme');
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#eef2f5] text-[#0F1114] antialiased selection:bg-[#0F1114] selection:text-white dark:bg-[#0B0D10] dark:text-[#F3F4F6] dark:selection:bg-[#F3F4F6] dark:selection:text-[#0F1114]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
